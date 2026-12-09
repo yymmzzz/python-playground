@@ -1,8 +1,9 @@
 # Python
+.venv/
 __pycache__/
 *.pyc
-.venv/
 .env
+.ruff_cache/
 
 # Claude Code (개인 로컬 설정)
 .claude/settings.json
